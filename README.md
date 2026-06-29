@@ -1,0 +1,2 @@
+# medinova
+hospital management system

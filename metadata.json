@@ -1,0 +1,6 @@
+{
+  "name": "MediNova Nexus",
+  "description": "Smart Hospital Management System by Jagannath Mohapatra. Features immediate room admission before payment, real-time analytics, multi-currency billing, medicine tracking, and an AI clinical advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
